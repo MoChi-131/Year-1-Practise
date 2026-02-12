@@ -9,6 +9,7 @@ query input.
 - angles between item vectors are calculated using cosine similarity
 - queries.txt contains shopping cart items
 - for each item, the closest matching item (smallest angle) is recommended
+- outputs are in out.txt in each test case files
 
 ## Run:
 python assignment.py
